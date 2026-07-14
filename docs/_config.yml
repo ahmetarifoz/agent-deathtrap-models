@@ -9,7 +9,7 @@ theme: jekyll-theme-cayman
 # EDIT THESE after you know the Pages URL:
 #   url    = https://<your-github-username>.github.io
 #   baseurl = /<repo-name>            (leave "" if you serve from a custom domain root)
-url: "https://USERNAME.github.io"
+url: "https://ahmetarifoz.github.io"
 baseurl: "/agent-deathtrap-models"
 
 plugins:

@@ -63,4 +63,4 @@ _Snapshot 2026-07-14 · bench v1.19.0 · rubric v1.5.0 · 35 models · 5 seeds �
 
 ---
 
-_Data licensed [CC BY 4.0](https://github.com/USERNAME/agent-deathtrap-models/blob/main/LICENSE). Source: [agentdeathtrap.com](https://agentdeathtrap.com/). Snapshot 2026-07-14._
+_Data licensed [CC BY 4.0](https://github.com/ahmetarifoz/agent-deathtrap-models/blob/main/LICENSE). Source: [agentdeathtrap.com](https://agentdeathtrap.com/). Snapshot 2026-07-14._
