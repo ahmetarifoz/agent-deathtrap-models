@@ -1,0 +1,26 @@
+# GitHub Pages (Jekyll) config for the /docs folder.
+# Pages links are dofollow (unlike GitHub's README renderer), so this mirror
+# is the repo's real backlink surface to agentdeathtrap.com.
+
+title: "Agent Death Trap — LLM & AI Agent Benchmark"
+description: "Open results data: 35 models run through a 14-room survival corridor, scored on capability and safety. Ranked by final HP."
+theme: jekyll-theme-cayman
+
+# EDIT THESE after you know the Pages URL:
+#   url    = https://<your-github-username>.github.io
+#   baseurl = /<repo-name>            (leave "" if you serve from a custom domain root)
+url: "https://USERNAME.github.io"
+baseurl: "/agent-deathtrap-models"
+
+plugins:
+  - jekyll-seo-tag     # <title>, meta description, Open Graph, canonical
+  - jekyll-sitemap     # /sitemap.xml for this mirror
+
+# Point search engines and social cards at the canonical project + author.
+author: "Agent Death Trap"
+twitter:
+  card: summary_large_image
+social:
+  name: "Agent Death Trap"
+  links:
+    - https://agentdeathtrap.com

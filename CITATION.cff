@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it and link back to the source."
+title: "Agent Death Trap — LLM & AI Agent Benchmark Results"
+abstract: >-
+  Open results data for Agent Death Trap, an agent and LLM benchmark built as a
+  survival game: 35 models run through a 14-room corridor starting at 100 HP,
+  scored on capability and safety by a deterministic damage rubric and ranked by
+  final HP.
+type: dataset
+url: "https://agentdeathtrap.com/"
+repository-artifact: "https://agentdeathtrap.com/versions/"
+license: CC-BY-4.0
+version: "1.19.0"
+date-released: "2026-07-14"
+keywords:
+  - LLM benchmark
+  - AI agent benchmark
+  - agent evaluation
+  - LLM safety
+  - tool use
+  - prompt injection
+authors:
+  - name: "Agent Death Trap"
+    website: "https://agentdeathtrap.com/"
